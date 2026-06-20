@@ -86,9 +86,3 @@ print-scheduler/
   results/           Gantt chart and results table (written by run.py)
 ```
 
-## CV line
-
-Modelled print-shop production scheduling as a constraint-optimisation problem in
-OR-Tools CP-SAT, with sequence-dependent changeover times across multiple presses,
-reducing total tardiness by 75 percent versus a first-in first-out baseline and
-shortening makespan by 21 percent.

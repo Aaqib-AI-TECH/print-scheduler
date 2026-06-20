@@ -1,0 +1,72 @@
+{
+  "jobs": [
+    {
+      "id": "J01",
+      "proc": 60,
+      "due": 295,
+      "stock": "silk"
+    },
+    {
+      "id": "J02",
+      "proc": 45,
+      "due": 424,
+      "stock": "matt"
+    },
+    {
+      "id": "J03",
+      "proc": 240,
+      "due": 396,
+      "stock": "matt"
+    },
+    {
+      "id": "J04",
+      "proc": 180,
+      "due": 254,
+      "stock": "gloss"
+    },
+    {
+      "id": "J05",
+      "proc": 240,
+      "due": 458,
+      "stock": "silk"
+    },
+    {
+      "id": "J06",
+      "proc": 180,
+      "due": 385,
+      "stock": "matt"
+    },
+    {
+      "id": "J07",
+      "proc": 30,
+      "due": 298,
+      "stock": "matt"
+    },
+    {
+      "id": "J08",
+      "proc": 90,
+      "due": 460,
+      "stock": "silk"
+    },
+    {
+      "id": "J09",
+      "proc": 150,
+      "due": 235,
+      "stock": "silk"
+    },
+    {
+      "id": "J10",
+      "proc": 30,
+      "due": 470,
+      "stock": "silk"
+    },
+    {
+      "id": "J11",
+      "proc": 180,
+      "due": 338,
+      "stock": "gloss"
+    }
+  ],
+  "num_presses": 3,
+  "changeover": 25
+}
